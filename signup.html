@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | Auto Zone Showroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Auto Zone Showroom</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="listing.html">Car Listing</a>
+            <a href="rent.html">Rent a Car</a>                                                                                    .           <a href="profile.html">Profile</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html"class="active">Sign Up</a>
+            <a href="contact.html">Contact</a>
+            <a href="admin.html">Admin Panel</a>
+        </div>
+        <button id="themeToggle" class="theme-btn">🌗 Switch Layout</button>
+    </nav>
+
+    <main class="container">
+        <h1 class="title">Create an Account</h1>
+        
+        <form class="auth-form" id="signupForm">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Enter your username" required>
+            
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+            
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Create a password" required>
+            
+            <label for="mobile">Mobile</label>
+            <input type="tel" id="mobile" placeholder="Enter your mobile number">
+            
+            <label for="address">Address</label>
+            <input type="text" id="address" placeholder="Enter your address">
+            
+            <label>Gender</label>
+            <div class="radio-group">
+                <input type="radio" name="gender" id="male" value="male" required>
+                <label for="male">Male</label>
+                
+                <input type="radio" name="gender" id="female" value="female">
+                <label for="female">Female</label>
+            </div>
+            
+            <button type="submit">Create Account</button>
+            
+            <p style="margin-top: 20px; text-align: center; color: inherit;">
+                Already have an account? <a href="login.html" style="color: #00c3ff; font-weight: bold;">Login here</a>
+            </p>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Auto Zone Showroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <nav class="navbar">
+        <div class="logo">Auto Zone Showroom</div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="listing.html">Car Listing</a>
+            <a href="rent.html">Rent a Car</a>
+            <a href="profile.html">Profile</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+            <a href="contact.html">Contact</a>
+            <a href="admin.html">Admin Panel</a>
+        </div>
+        <button id="themeToggle" class="theme-btn">🌗 Switch Layout</button>
+    </nav>
+
+    <main>
+        <section class="home-hero">
+            <div class="hero-content">
+                <h1>Find Your Dream Car Today</h1>
+                <p>Egypt's premium destination for luxury and performance vehicles.</p>
+                <div class="quick-search">
+                    <select><option>Select Brand</option><option>BMW</option><option>Mercedes</option><option>Audi</option></select>
+                    <select><option>Select Body Type</option><option>Sedan</option><option>SUV</option><option>Sports</option></select>
+                    <a href="listing.html" class="search-btn">Search Inventory</a>
+                </div>
+            </div>
+        </section>
+        <section class="brands-section">
+            <h2>Trusted Brands</h2>
+            <div class="brand-logos">
+                <div class="brand">BMW</div>
+                <div class="brand">Mercedes-Benz</div>
+                <div class="brand">Audi</div>
+                <div class="brand">Porsche</div>
+            </div>
+        </section>
+        <section class="featured-cars">
+            <h2>Featured Vehicles</h2>
+            <div class="car-grid" style="margin-bottom: 0;">
+                
+                <div class="car-card">
+                    <div class="car-image"><img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=600&q=80" alt="BMW M4"></div>
+                    <div class="car-details">
+                        <h3>BMW M4 Competition</h3>
+                        <p class="price">4,000,000 EGP</p>
+                        <a href="rent.html" class="rent-btn" style="text-decoration:none; display:block; text-align:center;">Rent Now</a>
+                    </div>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-image"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&q=80" alt="Mercedes E-Class"></div>
+                    <div class="car-details">
+                        <h3>Mercedes-Benz E-Class</h3>
+                        <p class="price">3,200,000 EGP</p>
+                        <a href="rent.html" class="rent-btn" style="text-decoration:none; display:block; text-align:center;">Rent Now</a>
+                    </div>
+                </div>
+
+            </div>
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="listing.html" class="view-all-btn">View All Cars ➔</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rent a Car | Auto Zone Showroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Auto Zone Showroom</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="listing.html">Car Listing</a>
+            <a href="rent.html"class="active">Rent a Car</a>
+            <a href="profile.html">Profile</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+            <a href="contact.html">Contact</a>
+            <a href="admin.html">Admin Panel</a>
+        </div>
+        <button id="themeToggle" class="theme-btn">🌗 Switch Layout</button>
+    </nav>
+
+    <main class="container">
+        <h1 class="title">Secure Checkout</h1>
+        <p style="text-align: center; color: inherit; margin-bottom: 20px;">Complete your reservation details below.</p>
+
+        <form class="auth-form" id="checkoutForm" style="max-width: 600px;">
+            <h3 style="margin-bottom: 15px; color: inherit;">1. Vehicle Selection</h3>
+            <label for="carSelect">Choose Your Car</label>
+            <select id="carSelect" required style="width: 100%; padding: 10px; margin-bottom: 20px; border-radius: 5px; border: 1px solid #ccc;">
+                <option value="" disabled selected>Select a vehicle...</option>
+                <option value="BMW 3 Series">BMW 3 Series (2,500,000 EGP)</option>
+                <option value="BMW X5">BMW X5 (3,500,000 EGP)</option>
+                <option value="Mercedes E-Class">Mercedes-Benz E-Class (3,200,000 EGP)</option>
+                <option value="BMW M4">BMW M4 Competition (4,000,000 EGP)</option>
+                <option value="Audi R8">Audi R8 (4,500,000 EGP)</option>
+                <option value="Porsche 911 GT3">Porsche 911 GT3 (6,500,000 EGP)</option>
+                <option value="Range Rover Vogue">Range Rover Vogue (7,000,000 EGP)</option>
+                <option value="Mercedes G63 AMG">Mercedes-Benz G63 AMG (8,000,000 EGP)</option>
+                <option value="Tesla Model S">Tesla Model S Plaid (4,200,000 EGP)</option>
+                <option value="Ford Mustang GT">Ford Mustang GT (2,800,000 EGP)</option>
+                <option value="Chevrolet Corvette">Chevrolet Corvette C8 (4,600,000 EGP)</option>
+            </select>
+
+            <h3 style="margin-bottom: 15px; color: inherit;">3. Payment Method</h3>
+            <div class="radio-group" style="justify-content: flex-start; margin-bottom: 20px;">
+                <input type="radio" name="payment" id="creditCard" value="Credit Card" required>
+                <label for="creditCard" style="color: inherit;">Credit Card</label>
+                
+                <input type="radio" name="payment" id="cash" value="Cash on Delivery">
+                <label for="cash" style="color: inherit;">Cash on Pickup</label>
+            </div>
+
+            <button type="submit" style="margin-top: 10px;">Confirm & Book</button>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

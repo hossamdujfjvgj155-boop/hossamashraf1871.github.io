@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Auto Zone Showroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Auto Zone Showroom</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="listing.html">Car Listing</a>
+            <a href="rent.html">Rent a Car</a>
+            <a href="profile.html">Profile</a>
+            <a href="login.html"class="active">Login</a>
+            <a href="signup.html">Sign Up</a>
+            <a href="contact.html">Contact</a>
+            <a href="admin.html">Admin Panel</a>
+        </div>
+        <button id="themeToggle" class="theme-btn">🌗 Switch Layout</button>
+    </nav>
+
+    <main class="container">
+        <h1 class="title">Welcome Back</h1>
+        
+        <form class="auth-form" id="loginForm">
+            <label for="username">Username</label>
+            <input type="text" id="username" required placeholder="Enter your username">
+            
+            <label for="password">Password</label>
+            <input type="password" id="password" required placeholder="Enter your password">
+            
+            <div style="text-align: left; margin-bottom: 20px;">
+                <input type="checkbox" id="remember">
+                <label for="remember" style="display:inline; font-weight:normal; color: inherit;">Remember me</label>
+            </div>
+            
+            <button type="submit">Login</button>
+            
+            <p style="margin-top: 20px; text-align: center; color: inherit;">
+                Don't have an account? <a href="signup.html" style="color: #00c3ff; font-weight: bold;">Sign up here</a>
+            </p>
+        </form>    
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

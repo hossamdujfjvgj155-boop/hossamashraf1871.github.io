@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Listing | Auto Zone Showroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Auto Zone Showroom</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="listing.html" class="active">Car Listing</a>
+            <a href="rent.html">Rent a Car</a>
+            <a href="profile.html">Profile</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+            <a href="contact.html">Contact</a>
+            <a href="admin.html">Admin Panel</a>
+        </div>
+        <button id="themeToggle" class="theme-btn">🌗 Switch Layout</button>
+    </nav>
+
+    <main>
+        <section class="container" style="margin-bottom: 0;">
+            <h1 class="title" style="color: inherit;">Our Premium Inventory</h1>
+            <p style="color: inherit; margin-bottom: 20px;">Use the filters below to find the perfect vehicle for your needs.</p>
+            
+            <div class="filter-bar">
+    <div class="filter-group">
+        <label for="brandFilter">Brand:</label>
+        <select id="brandFilter">
+            <option value="all">All Brands</option>
+            <option value="bmw">BMW</option>
+            <option value="mercedes">Mercedes-Benz</option>
+            <option value="audi">Audi</option>
+            <option value="porsche">Porsche</option>
+            <option value="landrover">Land Rover</option>
+            <option value="tesla">Tesla</option>
+            <option value="ford">Ford</option>
+            <option value="chevrolet">Chevrolet</option>
+        </select>
+    </div>
+    
+    <div class="filter-group">
+        <label for="categoryFilter">Category:</label>
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="sedan">Sedan</option>
+            <option value="suv">SUV</option>
+            <option value="sports">Sports</option>
+        </select>
+    </div>
+    
+    <div class="filter-group">
+        <label for="priceFilter">Max Price: <span id="priceDisplay">8,000,000</span> EGP</label>
+        <input type="range" id="priceFilter" min="1000000" max="8000000" value="8000000" step="100000">
+    </div>
+</div>
+        </section>
+
+        <section class="car-grid" id="carGrid">
+            
+            <div class="car-card" data-category="sedan" data-price="2500000" data-brand="bmw">
+                <div class="car-image"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=600&q=80" alt="BMW 3 Series"></div>
+                <div class="car-details">
+                    <h3>BMW 3 Series</h3>
+                    <p class="price">2,500,000 EGP</p>
+                    <ul class="features"><li>Engine: 2.0L</li><li>5 Seats</li><li>Automatic</li></ul>
+                    <a href="rent.html" class="rent-btn" style="text-decoration:none; display:block; text-align:center;">Rent Now</a>
+                </div>
+            </div>
+
+            <div class="car-card" data-category="suv" data-price="3500000" data-brand="bmw">
+                <div class="car-image"><img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=600&q=80" alt="BMW X5"></div>
+                <div class="car-details">
+                    <h3>BMW X5</h3>
+                    <p class="price">3,500,000 EGP</p>
+                    <ul class="features"><li>Engine: 3.0L</li><li>7 Seats</li><li>AWD</li></ul>
+                    <a href="rent.html" class="rent-btn" style="text-decoration:none; display:block; text-align:center;">Rent Now</a>
+                </div>
+            </div>
+
+            <div class="car-card" data-category="sedan" data-price="3200000" data-brand="mercedes">
+                <div class="car-image"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&q=80" alt="Mercedes E-Class"></div>
+                <div class="car-details">
+                    <h3>Mercedes-Benz E-Class</h3>
+                    <p class="price">3,200,000 EGP</p>
+                    <ul class="features"><li>Engine: 2.0L Turbo</li><li>5 Seats</li><li>Luxury Interior</li></ul>
+                    <a href="rent.html" class="rent-btn" style="text-decoration:none; display:block; text-align:center;">Rent Now</a>
+                </div>
+            </div>
+
+            <div class="car-card" data-category="sports" data-price="4000000" data-brand="bmw">
+                <div class="car-image"><img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=600&q=80" alt="BMW M4"></div>
+                <div class="car-details">
+                    <h3>BMW M4 Competition</h3>
+                    <p class="price">4,000,000 EGP</p>
+                    <ul class="features"><li>Engine: 3.0L Twin-Turbo</li><li>2 Seats</li><li>RWD</li></ul>
+                    <a href="rent.html" class="rent-btn" style="text-decoration:none; display:block; text-align:center;">Rent Now</a>
+                </div>
+            </div>
+
+            <div class="car-card" data-category="sports" data-price="4500000" data-brand="audi">
+                <div class="car-image"><img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=600&q=80" alt="Audi R8"></div>
+                <div class="car-details">
+                    <h3>Audi R8</h3>
+                    <p class="price">4,500,000 EGP</p>
+                    <ul class="features"><li>Engine: 5.2L V10</li><li>2 Seats</li><li>Quattro AWD</li></ul>
+                    <a href="rent.html" class="rent-btn" style="text-decoration:none; display:block; text-align:center;">Rent Now</a>
+                </div>
+            </div>
+
+            <div class="car-card" data-category="sports" data-price="6500000" data-brand="porsche">
+                <div class="car-image">
+    <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?w=600&q=80" alt="Porsche 911 GT3">
+</div>
+                <div class="car-details">
+                    <h3>Porsche 911 GT3</h3>
+                    <p class="price">6,500,000 EGP</p>
+                    <ul class="features"><li>Engine: 4.0L Flat-6</li><li>2 Seats</li><li>Track Ready</li></ul>
+                    <a href="rent.html" class="rent-btn" style="text-decoration:none; display:block; text-align:center;">Rent Now</a>
+                </div>
+            </div>
+
+            <div class="car-card" data-category="suv" data-price="7000000" data-brand="landrover">
+                <div class="car-image"><img src="https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?w=600&q=80" alt="Range Rover"></div>
+                <div class="car-details">
+                    <h3>Range Rover Vogue</h3>
+                    <p class="price">7,000,000 EGP</p>
+                    <ul class="features"><li>Engine: 3.0L MHEV</li><li>5 Seats</li><li>Air Suspension</li></ul>
+                    <a href="rent.html" class="rent-btn" style="text-decoration:none; display:block; text-align:center;">Rent Now</a>
+                </div>
+            </div>
+
+            <div class="car-card" data-category="suv" data-price="8000000" data-brand="mercedes">
+                <div class="car-image"><img src="https://images.unsplash.com/photo-1520031441872-265e4ff70366?w=600&q=80" alt="Mercedes G-Class"></div>
+                <div class="car-details">
+                    <h3>Mercedes-Benz G63 AMG</h3>
+                    <p class="price">8,000,000 EGP</p>
+                    <ul class="features"><li>Engine: 4.0L V8 BiTurbo</li><li>5 Seats</li><li>Off-Road Legend</li></ul>
+                    <a href="rent.html" class="rent-btn" style="text-decoration:none; display:block; text-align:center;">Rent Now</a>
+                </div>
+            </div>
+
+            <div class="car-card" data-category="sedan" data-price="4200000" data-brand="tesla">
+                <div class="car-image"><img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=600&q=80" alt="Tesla Model S"></div>
+                <div class="car-details">
+                    <h3>Tesla Model S Plaid</h3>
+                    <p class="price">4,200,000 EGP</p>
+                    <ul class="features"><li>Engine: Tri-Motor EV</li><li>5 Seats</li><li>Autopilot</li></ul>
+                    <a href="rent.html" class="rent-btn" style="text-decoration:none; display:block; text-align:center;">Rent Now</a>
+                </div>
+            </div>
+
+            <div class="car-card" data-category="sports" data-price="2800000" data-brand="ford">
+                <div class="car-image">
+    <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=600&q=80" alt="Ford Mustang">
+</div>
+                <div class="car-details">
+                    <h3>Ford Mustang GT</h3>
+                    <p class="price">2,800,000 EGP</p>
+                    <ul class="features"><li>Engine: 5.0L V8</li><li>4 Seats</li><li>Muscle Car</li></ul>
+                    <a href="rent.html" class="rent-btn" style="text-decoration:none; display:block; text-align:center;">Rent Now</a>
+                </div>
+            </div>
+
+            <div class="car-card" data-category="sports" data-price="4600000" data-brand="chevrolet">
+                <div class="car-image"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600&q=80" alt="Chevrolet Corvette"></div>
+                <div class="car-details">
+                    <h3>Chevrolet Corvette C8</h3>
+                    <p class="price">4,600,000 EGP</p>
+                    <ul class="features"><li>Engine: 6.2L Mid-Engine V8</li><li>2 Seats</li><li>Convertible</li></ul>
+                    <a href="rent.html" class="rent-btn" style="text-decoration:none; display:block; text-align:center;">Rent Now</a>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
